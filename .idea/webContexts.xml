@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebContextManager">
+    <option name="state">
+      <map>
+        <entry key="file://$PROJECT_DIR$/src/main/webapp/admin/UMjobseeker.jsp" value="file://$PROJECT_DIR$/src/main/webapp/admin" />
+        <entry key="file://$PROJECT_DIR$/src/main/webapp/admin/systemlogs.jsp" value="file://$PROJECT_DIR$/src/main/webapp/admin" />
+        <entry key="file://$PROJECT_DIR$/src/main/webapp/index.jsp" value="file://$PROJECT_DIR$/src/main/webapp" />
+        <entry key="file://$PROJECT_DIR$/src/main/webapp/jobseeker/Applynow.jsp" value="file://$PROJECT_DIR$/src/main/webapp/jobseeker" />
+        <entry key="file://$PROJECT_DIR$/src/main/webapp/jobseeker/Jobdetails.jsp" value="file://$PROJECT_DIR$/src/main/webapp/jobseeker" />
+        <entry key="file://$PROJECT_DIR$/src/main/webapp/jobseeker/Searchjobs.jsp" value="file://$PROJECT_DIR$/src/main/webapp/jobseeker" />
+        <entry key="file://$PROJECT_DIR$/src/main/webapp/jobseeker/home.jsp" value="file://$PROJECT_DIR$/src/main/webapp/jobseeker" />
+      </map>
+    </option>
+  </component>
+</project>
